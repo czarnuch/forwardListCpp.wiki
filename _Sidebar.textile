@@ -1,4 +1,6 @@
 Główna
 * "Strona powitalna":https://github.com/czarnuch/forwardListCpp/wiki
-* * Inne
+* "Strona powitalna2":https://github.com/czarnuch/forwardListCpp/wiki
+
+Inne
 * "Strona powitalna2":https://github.com/czarnuch/forwardListCpp/wiki
