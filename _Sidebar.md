@@ -1,2 +1,1 @@
-Mój nowy side
-SD :8ball: 
+Mój nowy sidSD :8ball: 
