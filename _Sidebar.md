@@ -1,1 +1,0 @@
-Mój nowy sidSD :8ball: 
